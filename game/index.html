@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunnypatch Hollow — a little garden game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e4a2a;
+    font-family: 'Trebuchet MS', Verdana, sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  #shot-label {
+    color: #e8f6dc;
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    letter-spacing: 0.04em;
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+  }
+  .help {
+    color: #cfe4b8;
+    font-size: 13px;
+    margin: 10px 0 0 0;
+    text-align: center;
+    max-width: 1280px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<p id="shot-label">Sunnypatch Hollow</p>
+<canvas id="garden" width="1280" height="720"></canvas>
+<p class="help">Till grass with the hoe (1), plant seeds from your pouch (4–9), water with the can (2),
+  harvest ripe crops with the hand (3 or H). Press Space to end the day — watered crops grow,
+  seasons turn on the calendar, and out-of-season crops grow slowly. Rainy days water for free.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
